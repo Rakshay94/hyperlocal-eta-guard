@@ -1,0 +1,450 @@
+[
+  {
+    "name": "met_1",
+    "orders": [
+      {
+        "order_id": "O1",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 13,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "met_2",
+    "orders": [
+      {
+        "order_id": "O2",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 14,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "met_3",
+    "orders": [
+      {
+        "order_id": "O3",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 15,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "met_4",
+    "orders": [
+      {
+        "order_id": "O4",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 12,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "met_5",
+    "orders": [
+      {
+        "order_id": "O5",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 13,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "met_6",
+    "orders": [
+      {
+        "order_id": "O6",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 14,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "met_7",
+    "orders": [
+      {
+        "order_id": "O7",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 15,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "met_8",
+    "orders": [
+      {
+        "order_id": "O8",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 12,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "met_9",
+    "orders": [
+      {
+        "order_id": "O9",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 13,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "met_10",
+    "orders": [
+      {
+        "order_id": "O10",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 14,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "met_11",
+    "orders": [
+      {
+        "order_id": "O11",
+        "zone": "BLR-1",
+        "promised_mins": 15,
+        "actual_mins": 15,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "SLA_MET"
+  },
+  {
+    "name": "drift_12",
+    "orders": [
+      {
+        "order_id": "O12",
+        "zone": "BLR-2",
+        "promised_mins": 15,
+        "actual_mins": 17,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "ETA_DRIFT"
+  },
+  {
+    "name": "drift_13",
+    "orders": [
+      {
+        "order_id": "O13",
+        "zone": "BLR-2",
+        "promised_mins": 15,
+        "actual_mins": 18,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "ETA_DRIFT"
+  },
+  {
+    "name": "drift_14",
+    "orders": [
+      {
+        "order_id": "O14",
+        "zone": "BLR-2",
+        "promised_mins": 15,
+        "actual_mins": 19,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "ETA_DRIFT"
+  },
+  {
+    "name": "drift_15",
+    "orders": [
+      {
+        "order_id": "O15",
+        "zone": "BLR-2",
+        "promised_mins": 15,
+        "actual_mins": 20,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "ETA_DRIFT"
+  },
+  {
+    "name": "drift_16",
+    "orders": [
+      {
+        "order_id": "O16",
+        "zone": "BLR-2",
+        "promised_mins": 15,
+        "actual_mins": 21,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "ETA_DRIFT"
+  },
+  {
+    "name": "drift_17",
+    "orders": [
+      {
+        "order_id": "O17",
+        "zone": "BLR-2",
+        "promised_mins": 15,
+        "actual_mins": 22,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "ETA_DRIFT"
+  },
+  {
+    "name": "drift_18",
+    "orders": [
+      {
+        "order_id": "O18",
+        "zone": "BLR-2",
+        "promised_mins": 15,
+        "actual_mins": 17,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "ETA_DRIFT"
+  },
+  {
+    "name": "drift_19",
+    "orders": [
+      {
+        "order_id": "O19",
+        "zone": "BLR-2",
+        "promised_mins": 15,
+        "actual_mins": 18,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "ETA_DRIFT"
+  },
+  {
+    "name": "drift_20",
+    "orders": [
+      {
+        "order_id": "O20",
+        "zone": "BLR-2",
+        "promised_mins": 15,
+        "actual_mins": 19,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "ETA_DRIFT"
+  },
+  {
+    "name": "drift_21",
+    "orders": [
+      {
+        "order_id": "O21",
+        "zone": "BLR-2",
+        "promised_mins": 15,
+        "actual_mins": 20,
+        "cart_viewed": 1,
+        "checked_out": 1
+      }
+    ],
+    "expected": "ETA_DRIFT"
+  },
+  {
+    "name": "breach_22",
+    "orders": [
+      {
+        "order_id": "O22",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 28,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  },
+  {
+    "name": "breach_23",
+    "orders": [
+      {
+        "order_id": "O23",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 29,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  },
+  {
+    "name": "breach_24",
+    "orders": [
+      {
+        "order_id": "O24",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 30,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  },
+  {
+    "name": "breach_25",
+    "orders": [
+      {
+        "order_id": "O25",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 31,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  },
+  {
+    "name": "breach_26",
+    "orders": [
+      {
+        "order_id": "O26",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 32,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  },
+  {
+    "name": "breach_27",
+    "orders": [
+      {
+        "order_id": "O27",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 33,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  },
+  {
+    "name": "breach_28",
+    "orders": [
+      {
+        "order_id": "O28",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 34,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  },
+  {
+    "name": "breach_29",
+    "orders": [
+      {
+        "order_id": "O29",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 35,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  },
+  {
+    "name": "breach_30",
+    "orders": [
+      {
+        "order_id": "O30",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 26,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  },
+  {
+    "name": "breach_31",
+    "orders": [
+      {
+        "order_id": "O31",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 27,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  },
+  {
+    "name": "breach_32",
+    "orders": [
+      {
+        "order_id": "O32",
+        "zone": "BLR-3",
+        "promised_mins": 15,
+        "actual_mins": 28,
+        "cart_viewed": 1,
+        "checked_out": 0
+      }
+    ],
+    "expected": "SEVERE_BREACH"
+  }
+]
